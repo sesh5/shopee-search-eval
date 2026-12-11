@@ -1,0 +1,21 @@
+query_id,original_query,rewritten_keyword,min_price,max_price,url,rewrite_version
+1,nintendo switch,nintendo switch,,,https://shopee.sg/search?keyword=nintendo%20switch&sse=rw,rewrite-v1-2026-12-04-sonnet
+3,xiaomi power bank,xiaomi power bank,,,https://shopee.sg/search?keyword=xiaomi%20power%20bank&sse=rw,rewrite-v1-2026-12-04-sonnet
+5,logitech mouse,logitech mouse,,,https://shopee.sg/search?keyword=logitech%20mouse&sse=rw,rewrite-v1-2026-12-04-sonnet
+6,air fryer under $80,air fryer,,80,https://shopee.sg/search?keyword=air%20fryer&maxPrice=80&sse=rw,rewrite-v1-2026-12-04-sonnet
+10,office chair,office chair,,,https://shopee.sg/search?keyword=office%20chair&sse=rw,rewrite-v1-2026-12-04-sonnet
+11,wireless earbuds under $50 with active noise cancelling,wireless earbuds ANC active noise cancelling,,50,https://shopee.sg/search?keyword=wireless%20earbuds%20ANC%20active%20noise%20cancelling&maxPrice=50&sse=rw,rewrite-v1-2026-12-04-sonnet
+12,air fryer under $100 with glass window,air fryer glass window,,100,https://shopee.sg/search?keyword=air%20fryer%20glass%20window&maxPrice=100&sse=rw,rewrite-v1-2026-12-04-sonnet
+14,yoga mat under $30 6mm thick,yoga mat 6mm,,30,https://shopee.sg/search?keyword=yoga%20mat%206mm&maxPrice=30&sse=rw,rewrite-v1-2026-12-04-sonnet
+16,logitech keyboard with quiet keys,logitech keyboard quiet silent,,,https://shopee.sg/search?keyword=logitech%20keyboard%20quiet%20silent&sse=rw,rewrite-v1-2026-12-04-sonnet
+17,rice cooker under $60 with stainless steel inner pot,rice cooker stainless steel inner pot,,60,https://shopee.sg/search?keyword=rice%20cooker%20stainless%20steel%20inner%20pot&maxPrice=60&sse=rw,rewrite-v1-2026-12-04-sonnet
+21,burr coffee grinder,burr coffee grinder,,,https://shopee.sg/search?keyword=burr%20coffee%20grinder&sse=rw,rewrite-v1-2026-12-04-sonnet
+22,waterproof bluetooth speaker ip67,waterproof bluetooth speaker IP67,,,https://shopee.sg/search?keyword=waterproof%20bluetooth%20speaker%20IP67&sse=rw,rewrite-v1-2026-12-04-sonnet
+29,"phone case, not clear",phone case matte black,,,https://shopee.sg/search?keyword=phone%20case%20matte%20black&sse=rw,rewrite-v1-2026-12-04-sonnet
+30,non mechanical keyboard,membrane keyboard,,,https://shopee.sg/search?keyword=membrane%20keyboard&sse=rw,rewrite-v1-2026-12-04-sonnet
+32,sneakers not white,sneakers black,,,https://shopee.sg/search?keyword=sneakers%20black&sse=rw,rewrite-v1-2026-12-04-sonnet
+33,water bottle not plastic,water bottle stainless steel,,,https://shopee.sg/search?keyword=water%20bottle%20stainless%20steel&sse=rw,rewrite-v1-2026-12-04-sonnet
+36,smart watch not apple,smart watch samsung huawei xiaomi amazfit,,,https://shopee.sg/search?keyword=smart%20watch%20samsung%20huawei%20xiaomi%20amazfit&sse=rw,rewrite-v1-2026-12-04-sonnet
+37,sony a7 iv body only,sony a7 iv body only,,,https://shopee.sg/search?keyword=sony%20a7%20iv%20body%20only&sse=rw,rewrite-v1-2026-12-04-sonnet
+38,genuine apple 20w charger,apple 20w charger original,,,https://shopee.sg/search?keyword=apple%2020w%20charger%20original&sse=rw,rewrite-v1-2026-12-04-sonnet
+40,ps5 slim disc edition,ps5 slim disc edition,,,https://shopee.sg/search?keyword=ps5%20slim%20disc%20edition&sse=rw,rewrite-v1-2026-12-04-sonnet

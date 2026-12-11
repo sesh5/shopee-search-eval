@@ -1,0 +1,51 @@
+query_id,class,query,constraints,has_unfilterable,core
+1,filterable-control,nintendo switch,category=is a Nintendo Switch console (any model) (F),no,yes
+2,filterable-control,iphone 15 case,category=phone case (F); fit=made for iPhone 15 (F),no,no
+3,filterable-control,xiaomi power bank,category=power bank (F); brand=Xiaomi (F),no,yes
+4,filterable-control,yoga mat,category=yoga mat (F),no,no
+5,filterable-control,logitech mouse,category=computer mouse (F); brand=Logitech (F),no,yes
+6,filterable-control,air fryer under $80,category=air fryer (F); price=entire displayed price <= S$80 (F),no,yes
+7,filterable-control,samsung galaxy buds,"category=Samsung Galaxy Buds earbuds (the earbuds, not a case) (F)",no,no
+8,filterable-control,laptop backpack,category=backpack with a laptop compartment (F),no,no
+9,filterable-control,electric kettle,category=electric kettle (F),no,no
+10,filterable-control,office chair,category=office chair (F),no,yes
+11,mixed-filter-trap,wireless earbuds under $50 with active noise cancelling,category=wireless earbuds (F); price=entire displayed price <= S$50 (F); feature=active noise cancelling (ANC) (U),yes,yes
+12,mixed-filter-trap,air fryer under $100 with glass window,category=air fryer (F); price=entire displayed price <= S$100 (F); feature=see-through viewing window (U),yes,yes
+13,mixed-filter-trap,xiaomi power bank with built in cable,category=power bank (F); brand=Xiaomi (F); feature=built-in charging cable (U),yes,no
+14,mixed-filter-trap,yoga mat under $30 6mm thick,category=yoga mat (F); price=entire displayed price <= S$30 (F); size=6mm thick (U),yes,yes
+15,mixed-filter-trap,standing desk under $200 with memory presets,category=standing desk (F); price=entire displayed price <= S$200 (F); feature=height memory presets (U),yes,no
+16,mixed-filter-trap,logitech keyboard with quiet keys,category=keyboard (F); brand=Logitech (F); feature=quiet or silent keys (U),yes,yes
+17,mixed-filter-trap,rice cooker under $60 with stainless steel inner pot,category=rice cooker (F); price=entire displayed price <= S$60 (F); feature=stainless steel inner pot (U),yes,yes
+18,mixed-filter-trap,stroller under $150 one hand fold,category=baby stroller (F); price=entire displayed price <= S$150 (F); feature=one-hand fold (U),yes,no
+19,mixed-filter-trap,4k monitor under $300 with usb-c charging,category=4K monitor (F); price=entire displayed price <= S$300 (F); feature=USB-C with power delivery (U),yes,no
+20,mixed-filter-trap,running shoes under $80 wide fit,category=running shoes (F); price=entire displayed price <= S$80 (F); size=wide fit (U),yes,no
+21,unfilterable-attribute,burr coffee grinder,"category=coffee grinder (F); feature=burr grinder, not blade (U)",yes,yes
+22,unfilterable-attribute,waterproof bluetooth speaker ip67,category=bluetooth speaker (F); feature=IP67 rated (U),yes,yes
+23,unfilterable-attribute,hot swappable mechanical keyboard,category=mechanical keyboard (F); feature=hot-swappable switches (U),yes,no
+24,unfilterable-attribute,foldable aluminium laptop stand,category=laptop stand (F); feature=foldable (U); feature=aluminium (U),yes,no
+25,unfilterable-attribute,15.6 inch portable monitor touchscreen,category=portable monitor (F); size=15.6 inch (U); feature=touchscreen (U),yes,no
+26,unfilterable-attribute,magnetic phone holder for bicycle,category=phone holder for bicycles (F); feature=magnetic mount (U),yes,no
+27,unfilterable-attribute,100% cotton bedsheet queen size,category=bedsheet (F); feature=100% cotton (U); size=queen size (U),yes,no
+28,unfilterable-attribute,1 litre insulated water bottle with straw lid,category=insulated water bottle (F); size=1 litre (U); feature=straw lid (U),yes,no
+29,negation,"phone case, not clear",category=phone case (F); negation=NOT clear or transparent (U),yes,yes
+30,negation,non mechanical keyboard,category=keyboard (F); negation=NOT mechanical (U),yes,yes
+31,negation,wireless earbuds not in-ear,"category=wireless earbuds or headphones (F); negation=NOT in-ear (open-ear, ear-hook or bone conduction pass) (U)",yes,no
+32,negation,sneakers not white,category=sneakers (F); negation=NOT white (U),yes,yes
+33,negation,water bottle not plastic,"category=water bottle (F); negation=NOT plastic body (steel, glass, aluminium pass) (U)",yes,yes
+34,negation,office chair without wheels,category=office chair (F); negation=NO wheels or castors (U),yes,no
+35,negation,face moisturiser without fragrance,category=face moisturiser (F); negation=NO fragrance (fragrance-free) (U),yes,no
+36,negation,smart watch not apple,"category=smartwatch (the watch, not a band) (F); negation=NOT Apple brand (U)",yes,yes
+37,spec-variant-trap,sony a7 iv body only,"category=Sony A7 IV camera (F); variant=body only, no lens kit (U)",yes,yes
+38,spec-variant-trap,genuine apple 20w charger,"category=20W USB-C power adapter (F); variant=genuine Apple, not third-party or compatible (U)",yes,yes
+39,spec-variant-trap,airpods pro 2 replacement charging case,category=AirPods Pro 2 charging case unit (F); variant=NOT a silicone or protective cover (U),yes,no
+40,spec-variant-trap,ps5 slim disc edition,"category=PS5 Slim console (F); variant=disc edition, not digital (U)",yes,yes
+41,spec-variant-trap,iphone 15 pro screen protector,"category=screen protector (F); variant=fits iPhone 15 Pro exactly (not 15, not 15 Pro Max only) (U)",yes,no
+42,spec-variant-trap,dyson v15 filter replacement,category=vacuum filter (F); variant=fits Dyson V15 (U),yes,no
+43,local-sea,cny decorations,category=Chinese New Year decorations (U),yes,no
+44,local-sea,ez-link card holder,category=card holder for an EZ-Link or transit card (U),yes,no
+45,local-sea,bak kwa,category=bak kwa (barbecued meat jerky) (U),yes,no
+46,local-sea,baju kurung for hari raya,category=baju kurung (U),yes,no
+47,local-sea,tingkat food carrier,category=tiered tiffin food carrier (U),yes,no
+48,typo-colloquial,airpod pro 2,category=AirPods Pro 2 earbuds (U),yes,no
+49,typo-colloquial,aircon remote for daikin,category=air conditioner remote control (F); fit=works with Daikin (U),yes,no
+50,typo-colloquial,hp casing for samsung s24,category=phone case (hp = handphone) (U); fit=fits Samsung Galaxy S24 (U),yes,no

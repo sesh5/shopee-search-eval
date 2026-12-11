@@ -1,0 +1,69 @@
+Judging 40 query captures with sonnet (judge-v2.3-2026-12-05).
+  q1 llm_rewrite: {'FAIL': 3, 'PASS': 10}
+  q1 shopee_app_search: {'FAIL': 3, 'PASS': 10}
+  q3 llm_rewrite: {'PASS': 12, 'FAIL': 2}
+  q3 shopee_app_search: {'PASS': 12, 'FAIL': 2}
+  q5 llm_rewrite: {'PASS': 10}
+  q5 shopee_app_search: {'PASS': 10}
+  q6 llm_rewrite: {'PASS': 9, 'FAIL': 1, 'UNJUDGEABLE': 1}
+  q6 shopee_app_search: {'FAIL': 3, 'PASS': 11}
+  q10 llm_rewrite: {'PASS': 14, 'FAIL': 1}
+  q10 shopee_app_search: {'PASS': 14, 'FAIL': 1}
+  q11 llm_rewrite: {'UNJUDGEABLE': 4, 'PASS': 7}
+  q11 shopee_app_search: {'FAIL': 9, 'PASS': 5}
+  q12 llm_rewrite: {'PASS': 8, 'UNJUDGEABLE': 3}
+  q12 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q14 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q14 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q16 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q16 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q17 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q17 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q21 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q21 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q22 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q22 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q29 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q29 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q30 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q30 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q32 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q32 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q33 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q33 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q36 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q36 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q37 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q37 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q38 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q38 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q40 llm_rewrite: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+  q40 shopee_app_search: FAILED (Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+); will retry next run
+done

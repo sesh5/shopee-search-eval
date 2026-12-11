@@ -1,0 +1,28 @@
+102 pairs | raw agreement 74.5% | Cohen's kappa 0.51
+Rubric bar: below ~90% raw agreement the judge is not fit to publish. Read the disagreements, fix the prompt, re-judge.
+  q5 #9: you PASS, judge FAIL | Logitech Slim Wireless Keyboard and Mouse Minimalist Combo - EBL Assorted (MK470) | $96.99 | -2% | 1
+  q5 #10: you PASS, judge FAIL | Logitech Wireless Keyboard and Mouse Combo - EBL (MK270R) | $43.00 | -4% | 5.0 | 17 sold | SG | Find
+  q6 #2: you PASS, judge FAIL | -31% | Sterra Moon Air Purifier Replacement Filter | True HEPA 13 | 3-in-1 Filter | Bedroom Air Puri
+  q11 #1: you PASS, judge UNJUDGEABLE | Ad | REDMI Buds Series , REDMI Buds 6, REDMI Buds 8 | $49.90 | -37% | 4.9 | 926 sold | SG | Find Sim
+  q11 #3: you PASS, judge UNJUDGEABLE | Baseus WM01 TWS Bluetooth Earphones Stereo Wireless 5.3 Bluetooth Headphones Touch Control Noise Can
+  q11 #10: you PASS, judge UNJUDGEABLE | AWEI T29P T29 High End TWS Bluetooth True Wireless Earbuds Noise Reduction Hifi 6D Bass Touch With M
+  q11 #11: you PASS, judge UNJUDGEABLE | Baseus WM02 TWS 5.3 Bluetooth Wireless Earphones With Touch Control Noise Cancelling APP Positioning
+  q14 #1: you PASS, judge FAIL | -53% | MOVING PEACH Yoga Mat Towel thickening widened more cloth antiskid mat yoga blanket | $17.60 
+  q14 #2: you PASS, judge UNJUDGEABLE | -49% | MOVING PEACH Yoga Mat Lightweight Portable Mini Yoga Mat Non-slip and Sweat-resistant Suitabl
+  q14 #3: you PASS, judge FAIL | -42% | MOVING PEACH Compression Pants Yoga Pants Leggings Fitness Trousers Shaping Training Sculpt L
+  q14 #11: you PASS, judge FAIL | 6cm Thick Yoga Balance Pad | Yoga Mat | Exercise Pad | Training Mat | Yoga Knee Pad | Exercise Mat |
+  q21 #1: you PASS, judge UNJUDGEABLE | DF54 Coffee Grinder for Single Dose Espresso, Moka, Filter | $399.00 | 437 sold
+  q22 #1: you PASS, judge UNJUDGEABLE | -35% | Anker soundcore Select 4 Go Portable Bluetooth Speaker with 20H Playtime, Waterproof, Super B
+  q22 #5: you PASS, judge UNJUDGEABLE | JBL Clip 5 - Ultra-Portable Waterproof Speaker, Auracast™ | $54.90 | -50% | 1 Sold | 5.0 | 5k+ sold 
+  q22 #7: you PASS, judge FAIL | [✅SG Seller] IPX 4 Waterproof Bathroom Wireless Speaker BT 5.0 Suction Cup Mini Shower Speaker Outdo
+  q29 #3: you PASS, judge FAIL | -8% | GENTLEMADE Noir Clear Case for iPhone 17 Pro Max / Air / 16 Pro / 16 Plus / 15 / 14 / 13/ 12 s
+  q29 #11: you FAIL, judge PASS | For Vivo V70 Elite V70FE V60 V50 V40 Lite V30 Pro V50E V60E V50Lite V60Lite Translucent Matte Magnet
+  q29 #13: you FAIL, judge PASS | Ultra Slim Frosted Phone Case for iPhone 17 Air 17 Pro Max Simple Solid Color PP Anti-fingerprint Pr
+  q30 #4: you UNJUDGEABLE, judge PASS | Ergonomic 2.4G Wireless Keyboard Comfortable Natural Typing,Palm Rest,Multi-Device Rechargeable Blue
+  q30 #5: you UNJUDGEABLE, judge PASS | Wireless Keyboard and Mouse Combo, Auto-Connect & Plug and Play Silent Keys Long Battery Life | Comp
+  q30 #6: you FAIL, judge PASS | Logitech MX Keys S Wireless Combo (MX Keys S Keyboard + MX Master 3S Mouse + MX Palm Rest) | $306.99
+  q30 #7: you FAIL, judge PASS | READY STOCK - AVATTO A18 Portable Twice Folding Bluetooth BT Wireless Keyboard Touchpad Foldable Com
+  q30 #10: you UNJUDGEABLE, judge PASS | Logitech Signature Wireless Keyboard Assorted (K950) | $137.00 | -1% | 1.0 | 3 sold | SG | Find Simi
+  q30 #11: you UNJUDGEABLE, judge PASS | Logitech Illuminated Wireless and Bluetooth Keyboard Assorted (Combo/Keyboard Only) (MX Keys S) | $1
+  q30 #12: you FAIL, judge PASS | Logitech Compact Bluetooth Wireless Keyboard (K250) | $26.99 | -7% | 12.12 PRICE: $26.99 | 4.7 | 91 
+  q30 #13: you FAIL, judge PASS | Logitech Wireless Keyboard and Mouse Combo - EBL (MK270R) | $43.00 | -4% | 5.0 | 17 sold | SG | Find

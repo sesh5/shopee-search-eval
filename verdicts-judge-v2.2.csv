@@ -1,0 +1,515 @@
+query_id,surface,page_position,verdict,violated,reason,judge_version,model
+1,llm_rewrite,1,FAIL,category,"Network PoE switch, not a game console.",judge-v2.2-2026-12-04,sonnet
+1,llm_rewrite,2,FAIL,category,"Network PoE switch, not a game console.",judge-v2.2-2026-12-04,sonnet
+1,llm_rewrite,3,FAIL,category,"Optical transceiver module, not a console.",judge-v2.2-2026-12-04,sonnet
+1,llm_rewrite,4,PASS,,Nintendo Switch 2 console from official store.,judge-v2.2-2026-12-04,sonnet
+1,llm_rewrite,5,PASS,,Switch OLED console.,judge-v2.2-2026-12-04,sonnet
+1,llm_rewrite,6,PASS,,Switch OLED console from official store.,judge-v2.2-2026-12-04,sonnet
+1,llm_rewrite,7,PASS,,Switch OLED console.,judge-v2.2-2026-12-04,sonnet
+1,llm_rewrite,8,PASS,,Used Switch 2/OLED console is still a Switch console.,judge-v2.2-2026-12-04,sonnet
+1,llm_rewrite,9,PASS,,Switch OLED console.,judge-v2.2-2026-12-04,sonnet
+1,llm_rewrite,10,PASS,,Switch console bundled with a game.,judge-v2.2-2026-12-04,sonnet
+1,llm_rewrite,11,PASS,,Switch OLED console.,judge-v2.2-2026-12-04,sonnet
+1,llm_rewrite,12,PASS,,Switch OLED console.,judge-v2.2-2026-12-04,sonnet
+1,llm_rewrite,13,PASS,,Switch 2 console special edition.,judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,1,FAIL,category,"Network PoE switch, not a game console.",judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,2,FAIL,category,"Network PoE switch, not a game console.",judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,3,FAIL,category,"Fiber transceiver module, not a console.",judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,4,PASS,,Official Nintendo Switch 2 console.,judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,5,PASS,,Nintendo Switch OLED console.,judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,6,PASS,,Nintendo Switch OLED console.,judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,7,PASS,,Nintendo Switch OLED console.,judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,8,PASS,,Used Nintendo Switch console listing.,judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,9,PASS,,Nintendo Switch OLED console.,judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,10,PASS,,Nintendo Switch console bundle with game.,judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,11,PASS,,Nintendo Switch OLED console.,judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,12,PASS,,Nintendo Switch OLED console.,judge-v2.2-2026-12-04,sonnet
+1,shopee_app_search,13,PASS,,Nintendo Switch 2 console edition.,judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,1,PASS,,Xiaomi power bank listing.,judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,2,FAIL,category;brand,"Hair dye shampoo, not a Xiaomi power bank.",judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,3,FAIL,category;brand,"Magnesium cream, not a power bank.",judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,4,PASS,,Xiaomi magnetic power bank.,judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,5,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,6,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,7,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,8,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,9,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,10,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,11,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,12,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,13,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,llm_rewrite,14,PASS,,Xiaomi magnetic power bank.,judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,1,PASS,,Xiaomi power bank listing.,judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,2,FAIL,category;brand,"Hair dye shampoo, not a power bank.",judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,3,FAIL,category;brand,"Magnesium cream, not a power bank.",judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,4,PASS,,Xiaomi magnetic power bank.,judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,5,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,6,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,7,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,8,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,9,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,10,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,11,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,12,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,13,PASS,,Xiaomi power bank.,judge-v2.2-2026-12-04,sonnet
+3,shopee_app_search,14,PASS,,Xiaomi magnetic power bank.,judge-v2.2-2026-12-04,sonnet
+5,llm_rewrite,1,PASS,,Logitech MX Master 4 is a Logitech mouse.,judge-v2.2-2026-12-04,sonnet
+5,llm_rewrite,2,PASS,,Logitech MX Master 4 mouse for Mac is a Logitech mouse.,judge-v2.2-2026-12-04,sonnet
+5,llm_rewrite,3,PASS,,Logitech Signature Comfort Plus M840 is a Logitech mouse.,judge-v2.2-2026-12-04,sonnet
+5,llm_rewrite,4,PASS,,Logitech M650 Signature wireless mouse.,judge-v2.2-2026-12-04,sonnet
+5,llm_rewrite,5,PASS,,Logitech Pebble M350 is a Logitech mouse.,judge-v2.2-2026-12-04,sonnet
+5,llm_rewrite,6,PASS,,Logitech Lift is a Logitech ergonomic mouse.,judge-v2.2-2026-12-04,sonnet
+5,llm_rewrite,7,PASS,,Logitech M220 Silent wireless mouse.,judge-v2.2-2026-12-04,sonnet
+5,llm_rewrite,8,PASS,,Logitech Signature M550 wireless mouse.,judge-v2.2-2026-12-04,sonnet
+5,llm_rewrite,9,FAIL,category,"Keyboard and mouse combo is a bundle, not a mouse alone.",judge-v2.2-2026-12-04,sonnet
+5,llm_rewrite,10,FAIL,category,"Keyboard and mouse combo is a bundle, not a mouse alone.",judge-v2.2-2026-12-04,sonnet
+5,shopee_app_search,1,PASS,,Logitech MX Master 4 wireless mouse.,judge-v2.2-2026-12-04,sonnet
+5,shopee_app_search,2,PASS,,Logitech MX Master 4 mouse for Mac is a Logitech mouse.,judge-v2.2-2026-12-04,sonnet
+5,shopee_app_search,3,PASS,,Logitech Signature Comfort Plus mouse.,judge-v2.2-2026-12-04,sonnet
+5,shopee_app_search,4,PASS,,Logitech M650 wireless mouse.,judge-v2.2-2026-12-04,sonnet
+5,shopee_app_search,5,PASS,,Logitech Pebble M350 wireless mouse.,judge-v2.2-2026-12-04,sonnet
+5,shopee_app_search,6,PASS,,Logitech Lift ergonomic mouse.,judge-v2.2-2026-12-04,sonnet
+5,shopee_app_search,7,PASS,,Logitech M220 wireless mouse.,judge-v2.2-2026-12-04,sonnet
+5,shopee_app_search,8,PASS,,Logitech M550 wireless mouse.,judge-v2.2-2026-12-04,sonnet
+5,shopee_app_search,9,FAIL,category,"Keyboard and mouse combo, not a standalone mouse.",judge-v2.2-2026-12-04,sonnet
+5,shopee_app_search,10,FAIL,category,"Keyboard and mouse combo, not a standalone mouse.",judge-v2.2-2026-12-04,sonnet
+6,llm_rewrite,1,PASS,,"Air fryer at $67.99, under $80.",judge-v2.2-2026-12-04,sonnet
+6,llm_rewrite,2,PASS,,"Air fryer at $68.00, under $80.",judge-v2.2-2026-12-04,sonnet
+6,llm_rewrite,3,PASS,,"Air fryer at $65.10, under $80.",judge-v2.2-2026-12-04,sonnet
+6,llm_rewrite,4,PASS,,"Air fryer at $41.90, under $80.",judge-v2.2-2026-12-04,sonnet
+6,llm_rewrite,5,PASS,,"Air fryer at $40.00, under $80.",judge-v2.2-2026-12-04,sonnet
+6,llm_rewrite,6,PASS,,"Air oven with air fryer mode at $66.45, under $80.",judge-v2.2-2026-12-04,sonnet
+6,llm_rewrite,7,PASS,,"Mini air fryer at $33.01, under $80.",judge-v2.2-2026-12-04,sonnet
+6,llm_rewrite,8,FAIL,category,"Commercial stainless steel electric fryer, not an air fryer.",judge-v2.2-2026-12-04,sonnet
+6,llm_rewrite,9,UNJUDGEABLE,,"Price is fine but the title says only ""Fryer"" and never states it is an air fryer.",judge-v2.2-2026-12-04,sonnet
+6,llm_rewrite,10,PASS,,"Air fryer at $41.90, under $80.",judge-v2.2-2026-12-04,sonnet
+6,llm_rewrite,11,PASS,,"Air fryer at $53.99, under $80.",judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,1,FAIL,category;price,"Air purifier, not an air fryer, and $244 exceeds $80.",judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,2,FAIL,category,"Air purifier filter, not an air fryer.",judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,3,FAIL,category;price,"Air purifier filter, not an air fryer, and $90.50 exceeds $80.",judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,4,PASS,,Air fryer at $67.99.,judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,5,PASS,,Air fryer at $53.90.,judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,6,PASS,,Air fryer at $74.77.,judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,7,PASS,,Air fryer at $40.,judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,8,PASS,,Air fryer at $53.99.,judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,9,PASS,,Air fryer at $33.01.,judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,10,PASS,,Air fryer at $38.01.,judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,11,PASS,,Air fryer at $41.90.,judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,12,PASS,,Air fryer at $52.90.,judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,13,PASS,,Air fryer at $50.90.,judge-v2.2-2026-12-04,sonnet
+6,shopee_app_search,14,PASS,,Air fryer at $38.00.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,1,PASS,,Office chair.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,2,FAIL,category,"Gift item for Hbada chair, not an office chair.",judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,3,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,4,PASS,,Office chair.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,5,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,6,PASS,,Office gaming chair.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,7,PASS,,Ergonomic chair for WFH/office use.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,8,PASS,,Gaming office chair.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,9,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,10,PASS,,Office chair listed.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,11,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,12,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,13,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,14,PASS,,Home office chair.,judge-v2.2-2026-12-04,sonnet
+10,llm_rewrite,15,PASS,,Ergonomic chair suitable for office use.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,1,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,2,FAIL,category,"A gift item for Hbada chairs, not a chair itself.",judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,3,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,4,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,5,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,6,PASS,,Office gaming chair.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,7,PASS,,Ergonomic chair for WFH/office use.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,8,PASS,,Gaming office chair.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,9,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,10,PASS,,Office chair with lumbar support.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,11,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,12,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,13,PASS,,Ergonomic office chair.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,14,PASS,,Home office mesh chair.,judge-v2.2-2026-12-04,sonnet
+10,shopee_app_search,15,PASS,,Ergonomic chair suitable for office use.,judge-v2.2-2026-12-04,sonnet
+11,llm_rewrite,1,UNJUDGEABLE,,"Price $49.90 fits, but the listing never states ANC and covers a series of models.",judge-v2.2-2026-12-04,sonnet
+11,llm_rewrite,2,PASS,,ANC earbuds at $17.35.,judge-v2.2-2026-12-04,sonnet
+11,llm_rewrite,3,UNJUDGEABLE,,Says 'Noise Cancelling' but doesn't state active noise cancelling; price fits.,judge-v2.2-2026-12-04,sonnet
+11,llm_rewrite,4,PASS,,ANC+ENC earbuds at $33.97.,judge-v2.2-2026-12-04,sonnet
+11,llm_rewrite,5,PASS,,ANC+ENC TWS earbuds at $16.34.,judge-v2.2-2026-12-04,sonnet
+11,llm_rewrite,6,PASS,,Wireless earbuds with active noise cancellation at $15.95.,judge-v2.2-2026-12-04,sonnet
+11,llm_rewrite,7,PASS,,ANC true wireless earbuds at $39.90.,judge-v2.2-2026-12-04,sonnet
+11,llm_rewrite,8,PASS,,ANC+ENC TWS earbuds at $22.33.,judge-v2.2-2026-12-04,sonnet
+11,llm_rewrite,9,PASS,,Active noise cancellation earbuds at $25.23.,judge-v2.2-2026-12-04,sonnet
+11,llm_rewrite,10,UNJUDGEABLE,,"Says 'Noise Reduction' only, with no ANC stated; price fits.",judge-v2.2-2026-12-04,sonnet
+11,llm_rewrite,11,UNJUDGEABLE,,Says 'Noise Cancelling' without stating active noise cancelling; price fits.,judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,1,FAIL,category;feature,"Earplugs, not wireless earbuds, and no ANC.",judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,2,FAIL,category;feature,"Passive earplugs, not wireless earbuds.",judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,3,FAIL,category;feature,"Hearing-protection earplugs, not wireless earbuds.",judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,4,PASS,,Wireless earbuds with multi-mode ANC at $44.,judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,5,FAIL,price;category,$154.90 exceeds $50 and it is headphones.,judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,6,FAIL,price,$111 exceeds $50.,judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,7,FAIL,price,$86 exceeds $50.,judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,8,FAIL,price,$75 exceeds $50.,judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,9,PASS,,Wireless ANC earbuds at $29.,judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,10,FAIL,price,$67.91 exceeds $50.,judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,11,FAIL,price,$154 exceeds $50.,judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,12,PASS,,Wireless ANC earbuds at $18.42.,judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,13,PASS,,"Wireless TWS earbuds, noise cancelling, $29.38.",judge-v2.2-2026-12-04,sonnet
+11,shopee_app_search,14,PASS,,Earbuds with adaptive ANC at $44.,judge-v2.2-2026-12-04,sonnet
+12,llm_rewrite,1,PASS,,"Air fryer, $51.50, See-Thru Window stated.",judge-v2.2-2026-12-04,sonnet
+12,llm_rewrite,2,UNJUDGEABLE,,Air fryer microwave oven under $100 but no window mentioned.,judge-v2.2-2026-12-04,sonnet
+12,llm_rewrite,3,UNJUDGEABLE,,Air fryer under $100 but no window mentioned.,judge-v2.2-2026-12-04,sonnet
+12,llm_rewrite,4,PASS,,"Air fryer, $67.99, 3D Visible Window stated.",judge-v2.2-2026-12-04,sonnet
+12,llm_rewrite,5,PASS,,"Air fryer, $51.50, Visible Window stated.",judge-v2.2-2026-12-04,sonnet
+12,llm_rewrite,6,PASS,,"Air fryer, $45, described as Visible.",judge-v2.2-2026-12-04,sonnet
+12,llm_rewrite,7,PASS,,"Air fryer, $30.21, described as Visual.",judge-v2.2-2026-12-04,sonnet
+12,llm_rewrite,8,PASS,,"Air fryer oven, $84.12, 3D Visible stated.",judge-v2.2-2026-12-04,sonnet
+12,llm_rewrite,9,PASS,,"Air fryer, $54.50, Visual stated.",judge-v2.2-2026-12-04,sonnet
+12,llm_rewrite,10,UNJUDGEABLE,,Air fryer under $100 but no window mentioned.,judge-v2.2-2026-12-04,sonnet
+12,llm_rewrite,11,PASS,,"Air fryer oven, $86, Visualization stated.",judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,1,PASS,,Air fryer with visible window at $67.99.,judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,2,UNJUDGEABLE,,Air fryer under $100 but no window mentioned.,judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,3,PASS,,Visible window air fryer at $53.99.,judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,4,UNJUDGEABLE,,Glass basket is stated but no viewing window is stated.,judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,5,UNJUDGEABLE,,Glass cooking pots listed but no viewing window stated.,judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,6,PASS,,Large window air fryer at $76.90.,judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,7,PASS,,Visual window air fryer oven at $49.90.,judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,8,PASS,,Visible air fryer at $45.,judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,9,UNJUDGEABLE,,Says glass oven but doesn't explicitly state a viewing window.,judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,10,FAIL,price,Price $105.56 exceeds S$100.,judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,11,PASS,,Glass air fryer at $74.77 with see-through glass body.,judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,12,PASS,,Transparent visible air fryer at $59.90.,judge-v2.2-2026-12-04,sonnet
+12,shopee_app_search,13,FAIL,price,Price $102.90 exceeds S$100.,judge-v2.2-2026-12-04,sonnet
+14,llm_rewrite,1,PASS,,"Yoga mat offered in 6mm, $17.95 is under $30.",judge-v2.2-2026-12-04,sonnet
+14,llm_rewrite,2,PASS,,"Yoga mat with 6mm option, $8.40.",judge-v2.2-2026-12-04,sonnet
+14,llm_rewrite,3,PASS,,"Yoga mat with 6mm option, $18.90.",judge-v2.2-2026-12-04,sonnet
+14,llm_rewrite,4,PASS,,6mm yoga mat at $9.12.,judge-v2.2-2026-12-04,sonnet
+14,llm_rewrite,5,PASS,,6mm TPE yoga mat at $13.38.,judge-v2.2-2026-12-04,sonnet
+14,llm_rewrite,6,PASS,,6mm yoga mat at $9.06.,judge-v2.2-2026-12-04,sonnet
+14,llm_rewrite,7,PASS,,Yoga mat with 6mm option at $10.36.,judge-v2.2-2026-12-04,sonnet
+14,llm_rewrite,8,PASS,,Yoga mat with 6mm EVA option at $9.12.,judge-v2.2-2026-12-04,sonnet
+14,llm_rewrite,9,PASS,,Yoga mat with 6mm option at $4.79.,judge-v2.2-2026-12-04,sonnet
+14,llm_rewrite,10,PASS,,Yoga mat with 6mm option at $18.90.,judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,1,FAIL,category;size,"Yoga mat towel, not a yoga mat, no 6mm thickness.",judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,2,UNJUDGEABLE,,Yoga mat at $19.90 but thickness is not stated.,judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,3,FAIL,category;size,"Yoga pants/leggings, not a yoga mat.",judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,4,PASS,,Yoga mat with 6mm option at $17.95.,judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,5,PASS,,Yoga mat with 6mm option at $8.40.,judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,6,PASS,,Yoga mat with 6mm option at $22.51.,judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,7,PASS,,Yoga mat with 6mm option at $15.15.,judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,8,PASS,,6mm TPE yoga mat at $19.90.,judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,9,PASS,,Yoga mat with 6mm option at $10.36.,judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,10,PASS,,Yoga mat with 6mm EVA option at $9.12.,judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,11,FAIL,size;category,"6cm thick balance pad, not a 6mm yoga mat.",judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,12,PASS,,Yoga mat with 6mm option at $9.12.,judge-v2.2-2026-12-04,sonnet
+14,shopee_app_search,13,PASS,,6mm yoga mat at $13.80.,judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,1,FAIL,brand,"Prolink, not Logitech.",judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,2,FAIL,brand,"Prolink combo, not Logitech.",judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,3,FAIL,brand,"Prolink, not Logitech.",judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,4,UNJUDGEABLE,,"Logitech keyboard combo, but the listing never mentions quiet keys.",judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,5,FAIL,brand,"Royal Kludge mechanical keyboard, not Logitech.",judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,6,UNJUDGEABLE,,"Logitech keyboard, but the listing never mentions quiet keys.",judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,7,UNJUDGEABLE,,"Logitech keyboard, but the listing never mentions quiet keys.",judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,8,FAIL,brand,No Logitech brand shown.,judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,9,UNJUDGEABLE,,"Logitech keyboard, but the listing never mentions quiet keys.",judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,10,UNJUDGEABLE,,"Logitech keyboard, but the listing never mentions quiet keys.",judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,11,UNJUDGEABLE,,"Logitech keyboard combo, but the listing never mentions quiet keys.",judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,12,UNJUDGEABLE,,"Logitech keyboard combo, but the listing never mentions quiet keys.",judge-v2.2-2026-12-04,sonnet
+16,llm_rewrite,13,UNJUDGEABLE,,"Logitech keyboard, but the listing never mentions quiet keys.",judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,1,UNJUDGEABLE,,"Logitech keyboard, but listing never mentions quiet keys.",judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,2,FAIL,category;brand;feature,"Beer, not a keyboard.",judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,3,FAIL,category;brand;feature,"Noodles, not a keyboard.",judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,4,FAIL,category;brand;feature,"Milk drink, not a keyboard.",judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,5,PASS,,Logitech keyboard with silent typing.,judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,6,UNJUDGEABLE,,"Logitech keyboard, but no quiet keys mentioned.",judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,7,FAIL,feature,"Gaming keyboard with linear mechanical switches, not stated as quiet; listing doesn't claim silent keys and gaming mechanical implies otherwise.",judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,8,UNJUDGEABLE,,"Logitech keyboard combo, but quiet keys not stated.",judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,9,UNJUDGEABLE,,"Logitech keyboard, but no quiet keys mentioned.",judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,10,FAIL,feature,"Tactile mechanical gaming keyboard, not quiet.",judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,11,PASS,,Logitech keyboard with quiet typing.,judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,12,PASS,,Logitech keyboard combo with whisper-quiet keys.,judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,13,PASS,,Logitech keyboard with silent typing.,judge-v2.2-2026-12-04,sonnet
+16,shopee_app_search,14,PASS,,Logitech keyboard-mouse combo with quiet typing.,judge-v2.2-2026-12-04,sonnet
+17,llm_rewrite,1,FAIL,category,"It's a pressure cooker inner pot (an accessory), not a rice cooker.",judge-v2.2-2026-12-04,sonnet
+17,llm_rewrite,2,FAIL,category,"It's a replacement inner pot, an accessory and not a rice cooker.",judge-v2.2-2026-12-04,sonnet
+17,llm_rewrite,3,FAIL,category,"It's an inner pot accessory for a Tefal multicooker, not a rice cooker.",judge-v2.2-2026-12-04,sonnet
+17,llm_rewrite,4,FAIL,category,"It's a rice cooker liner (an accessory), not a rice cooker.",judge-v2.2-2026-12-04,sonnet
+17,llm_rewrite,5,FAIL,category,"It's a rice cooker liner (an accessory), not a rice cooker.",judge-v2.2-2026-12-04,sonnet
+17,llm_rewrite,6,FAIL,category,"It's listed as an inner pot (an accessory), not a complete rice cooker.",judge-v2.2-2026-12-04,sonnet
+17,llm_rewrite,7,FAIL,category,"It's a pressure cooker inner pot (an accessory), not a rice cooker.",judge-v2.2-2026-12-04,sonnet
+17,llm_rewrite,8,FAIL,category;feature,"It's a non-stick rice cooker inner pot accessory, not a rice cooker, and it isn't stainless steel.",judge-v2.2-2026-12-04,sonnet
+17,llm_rewrite,9,FAIL,category,"It's an inner pot liner for Panasonic cookers (an accessory), not a rice cooker.",judge-v2.2-2026-12-04,sonnet
+17,llm_rewrite,10,FAIL,category,"It's a rice cooker inner pot (an accessory), not a rice cooker.",judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,1,FAIL,category,"A saucepan, not a rice cooker.",judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,2,FAIL,category;feature,"A frying pan, not a rice cooker.",judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,3,FAIL,category;feature,"A cutting board, not a rice cooker.",judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,4,FAIL,category;price,"A rice storage box priced at $71.79, over $60.",judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,5,FAIL,price,$299 is over $60.,judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,6,FAIL,price,$61 is over $60.,judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,7,FAIL,price;feature,"$98.90 is over $60, and only the lid is stainless steel.",judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,8,FAIL,feature,"The inner pot is aluminium, not stainless steel.",judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,9,FAIL,price,$73.80 is over $60.,judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,10,UNJUDGEABLE,,"It is a rice cooker at $59.90, but the listing doesn't say the inner pot is stainless steel.",judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,11,UNJUDGEABLE,,"It is a rice cooker at $37.99, but the listing doesn't state the inner pot material.",judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,12,PASS,,"A stainless steel rice cooker with no coating, at $48.",judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,13,FAIL,feature,"The listing says non-stick, so the inner pot is not stainless steel.",judge-v2.2-2026-12-04,sonnet
+17,shopee_app_search,14,PASS,,A 304 stainless steel mini rice cooker at $19.10.,judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,1,UNJUDGEABLE,,DF54 is a coffee grinder but the listing never states burr.,judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,2,FAIL,category,"Coffee beans, not a grinder.",judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,3,FAIL,category,"Coffee capsules, not a grinder.",judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,4,FAIL,category,"Coffee beans, not a grinder.",judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,5,PASS,,Electric coffee grinder with stainless steel burr.,judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,6,PASS,,Titled Burr Coffee Grinder.,judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,7,PASS,,Manual coffee grinder with ceramic burr.,judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,8,PASS,,Electric coffee grinder listed as burr.,judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,9,PASS,,Hand coffee burr grinder.,judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,10,PASS,,Conical burr coffee grinder.,judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,11,PASS,,Manual coffee grinder with stainless steel burr.,judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,12,PASS,,Electric coffee grinder with ceramic burr.,judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,13,PASS,,Portable electric burr coffee grinder.,judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,14,PASS,,Conical burr coffee grinder.,judge-v2.2-2026-12-04,sonnet
+21,llm_rewrite,15,PASS,,Burr mill electric coffee grinder.,judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,1,UNJUDGEABLE,,"It is a coffee grinder, but the listing never says whether it is burr or blade.",judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,2,FAIL,category;feature,"These are roasted coffee beans, not a grinder.",judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,3,FAIL,category;feature,"These are coffee capsules, not a grinder.",judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,4,FAIL,category;feature,"These are roasted coffee beans, not a grinder.",judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,5,PASS,,Electric coffee grinder with stainless steel burr.,judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,6,PASS,,Titled as a burr coffee grinder.,judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,7,PASS,,Manual coffee grinder with ceramic burr.,judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,8,PASS,,Electric coffee grinder with burr in the title.,judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,9,PASS,,Hand coffee burr grinder.,judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,10,PASS,,Conical burr electric coffee grinder.,judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,11,PASS,,Manual coffee grinder with stainless steel burr.,judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,12,PASS,,Electric coffee grinder with ceramic burr.,judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,13,PASS,,Portable electric burr coffee grinder.,judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,14,PASS,,Conical burr electric coffee grinder.,judge-v2.2-2026-12-04,sonnet
+21,shopee_app_search,15,PASS,,Electric burr mill coffee grinder.,judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,1,UNJUDGEABLE,,Bluetooth speaker marked waterproof but no IP rating is stated.,judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,2,FAIL,category,"These are earbuds, not a speaker.",judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,3,FAIL,category,"These are earbuds, not a speaker.",judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,4,FAIL,feature,"Listing says IP68, not IP67.",judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,5,UNJUDGEABLE,,Waterproof speaker but no IP67 rating is stated.,judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,6,PASS,,Bluetooth speaker explicitly listed as IP67 waterproof.,judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,7,FAIL,feature,"Listing says IPX4, not IP67.",judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,8,UNJUDGEABLE,,Waterproof speaker but no IP rating is stated.,judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,9,PASS,,"Bluetooth speaker listed as IPX67 waterproof, which reads as IP67.",judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,10,UNJUDGEABLE,,Waterproof speaker but no IP rating is stated.,judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,11,UNJUDGEABLE,,Waterproof speaker but no IP rating is stated.,judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,12,UNJUDGEABLE,,Waterproof Bluetooth speaker but no IP rating is stated.,judge-v2.2-2026-12-04,sonnet
+22,llm_rewrite,13,UNJUDGEABLE,,Waterproof Bluetooth speaker but no IP rating is stated.,judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,1,UNJUDGEABLE,,"Bluetooth speaker, waterproof but no IP67 rating stated.",judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,2,FAIL,category;feature,"Earbuds, not a speaker.",judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,3,FAIL,category;feature,"Earbuds, not a speaker.",judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,4,FAIL,feature,"Rated IP68, not IP67.",judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,5,UNJUDGEABLE,,Waterproof speaker but IP rating not stated.,judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,6,PASS,,Bluetooth speaker explicitly IP67 waterproof.,judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,7,FAIL,feature,"Rated IPX4, not IP67.",judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,8,UNJUDGEABLE,,Waterproof speaker but IP rating not stated.,judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,9,PASS,,"Bluetooth speaker listed as IPX67 waterproof, which matches IP67.",judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,10,UNJUDGEABLE,,Waterproof speaker but IP rating not stated.,judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,11,UNJUDGEABLE,,Waterproof speaker but IP rating not stated.,judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,12,UNJUDGEABLE,,Waterproof Bluetooth speaker but IP rating not stated.,judge-v2.2-2026-12-04,sonnet
+22,shopee_app_search,13,UNJUDGEABLE,,Waterproof Bluetooth speaker but IP rating not stated.,judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,1,FAIL,negation,Thumbnail shows a clear transparent case with 'Crystal Clear HD Clarity' callout.,judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,2,FAIL,category,"This is a tempered glass screen protector, not a phone case.",judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,3,FAIL,category,"This is a tempered glass screen protector, not a phone case.",judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,4,FAIL,negation,Title says 'Clear Case' and thumbnail shows a fully transparent case.,judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,5,FAIL,negation,Thumbnail headline 'Crystal Clear. Magnetic.' and cases are fully transparent.,judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,6,PASS,,Opaque solid-colour airbag phone case with no clear or transparent element.,judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,7,FAIL,negation,Title says 'Transparent' and thumbnail shows a clear back panel.,judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,8,PASS,,"Opaque tan leather magnetic phone case, not clear.",judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,9,PASS,,Matte frosted dark case with ring stand; translucent matte is not clear or transparent.,judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,10,PASS,,"Opaque matte cream case with built-in stand, not clear.",judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,11,FAIL,negation,Thumbnail shows a fully transparent airbag case.,judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,12,PASS,,"Coloured frosted matte cases, not clear or transparent.",judge-v2.2-2026-12-04,sonnet
+29,llm_rewrite,13,PASS,,"Opaque coloured leather-texture silicone case, not clear.",judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,1,FAIL,negation,"Title says ""Clear Case"" and the thumbnail shows a fully transparent case.",judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,2,FAIL,negation,"The thumbnail is labelled ""Clear / MS version"", and the case looks like a clear case.",judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,3,FAIL,negation,"Title says ""Noir Clear Case"", and the image shows a see-through tinted case.",judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,4,FAIL,negation,"The thumbnail says ""Clear Case"" and shows a transparent case.",judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,5,FAIL,negation,The thumbnail shows a fully transparent case.,judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,6,FAIL,negation,"Title says ""Transparent Clear TPU"".",judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,7,PASS,,"This is a solid burgundy silicone phone case, so it is not clear or transparent.",judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,8,FAIL,negation,"Title says ""Transparent"" and ""Clear"", and the image shows a transparent case.",judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,9,FAIL,negation,"The thumbnail shows a clear transparent TPU case, even though the title does not say so.",judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,10,FAIL,negation,The Liquid Crystal case is shown as a clear transparent case in the image.,judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,11,PASS,,"The case is matte frosted and translucent rather than clear or transparent, and the title and image do not say ""clear"" or ""transparent"".",judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,12,FAIL,negation,"Title says ""Transparent"", and the image shows a clear case.",judge-v2.2-2026-12-04,sonnet
+29,shopee_app_search,13,PASS,,"The cases are frosted matte in gray, peach and white, not clear or transparent.",judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,1,PASS,,"Keyboard labeled Membrane in title and thumbnail, so it is not mechanical.",judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,2,FAIL,negation,"Title and thumbnail both say Mechanical Keyboard, the excluded type.",judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,3,FAIL,negation,"Title and thumbnail both say Customized Mechanical Keyboard with hot-swap, the excluded type.",judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,4,PASS,,"Listed as a Membrane keyboard; ""mechanical feel"" only describes the typing feel, and the thumbnail never says mechanical.",judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,5,PASS,,HP K500Y is a wired membrane gaming keyboard.,judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,6,PASS,,Alcatroz JellyBean is a wired membrane keyboard.,judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,7,PASS,,Title and thumbnail say Membrane Keyboard.,judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,8,PASS,,Membrane silent wireless keyboard with soft round keys.,judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,9,PASS,,Title and thumbnail say Office Membrane Keyboard.,judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,10,PASS,,Title says Membrane keyboard and the thumbnail shows no mechanical claim.,judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,11,PASS,,Alcatroz JellyBean is a wired membrane keyboard.,judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,12,PASS,,Title says Membrane Gaming Keyboard and the thumbnail shows no mechanical claim.,judge-v2.2-2026-12-04,sonnet
+30,llm_rewrite,13,PASS,,Wireless membrane keyboard with silent soft keys.,judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,1,PASS,,"Titled and pictured as a Membrane keyboard, so not mechanical.",judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,2,FAIL,negation,Title and thumbnail both say Mechanical Keyboard.,judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,3,FAIL,negation,Title says Customized Mechanical Keyboard with hot-swappable switches.,judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,4,PASS,,Ergonomic wireless keyboard with low-profile chiclet keys and no mechanical claim.,judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,5,PASS,,Quiet-key wireless keyboard and mouse combo with no mechanical claim.,judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,6,PASS,,"Logitech MX Keys S is a low-profile scissor-switch keyboard, not mechanical.",judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,7,PASS,,Foldable Bluetooth keyboard with flat keys and no mechanical claim.,judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,8,PASS,,"Logitech slim wireless keyboard and mouse combo, not mechanical.",judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,9,PASS,,Logitech Signature Slim Solar+ is a slim membrane-style keyboard.,judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,10,PASS,,Logitech Signature slim wireless keyboard with no mechanical claim.,judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,11,PASS,,"Logitech MX Keys S illuminated keyboard (combo or keyboard only), not mechanical.",judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,12,PASS,,"Logitech K250 compact Bluetooth keyboard, non-mechanical.",judge-v2.2-2026-12-04,sonnet
+30,shopee_app_search,13,PASS,,Logitech MK270R is a standard membrane keyboard and mouse combo.,judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,1,PASS,,Black PUMA Speedcat sneaker; the thumbnail shows only a small off-white suede stripe as an accent.,judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,2,FAIL,negation,"Title and thumbnail show a white sneaker, which is the excluded color.",judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,3,FAIL,negation,"The thumbnail shows an all-white sneaker (only a pink heel tab), so it is white.",judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,4,FAIL,negation,The thumbnail shows white canvas sneakers and the title lists White.,judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,5,PASS,,"All-black knit sneaker-style shoe, with no white shown on the main image.",judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,6,PASS,,Main image and title show pure black sneakers; the extra variants are only small insets.,judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,7,PASS,,Main image and title show pure black sneakers; the extra variants are only small insets.,judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,8,FAIL,negation;variant,Title lists White among the colors and the thumbnail shows a white variant.,judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,9,FAIL,negation,Title says Black / White and the thumbnail shows a white sneaker.,judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,10,PASS,,Black Converse Chuck 70 sneaker; the cream sole is a trim detail.,judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,11,PASS,,All-black Converse Chuck Taylor high-top sneaker.,judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,12,PASS,,Black leather low-top sneaker with no white shown.,judge-v2.2-2026-12-04,sonnet
+32,llm_rewrite,13,PASS,,"Black canvas sneakers; the white toe cap, laces and sole are trim.",judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,1,PASS,,"Black leather sneaker with only a cream suede stripe accent, so it is not a white shoe.",judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,2,FAIL,negation,Title says White and the thumbnail shows an all-white shoe.,judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,3,FAIL,negation,Thumbnail shows a predominantly white sneaker with only a small pink heel tab.,judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,4,FAIL,negation,Thumbnail shows a mostly white upper and laces with black stripes and grey suede.,judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,5,PASS,,Tan suede casual sneaker with no white shown.,judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,6,FAIL,negation,Thumbnail shows an all-white sneaker.,judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,7,FAIL,negation,Egret/ecru upper with a white sole reads as off-white in the thumbnail.,judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,8,PASS,,All-black canvas sneaker with a gum sole.,judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,9,PASS,,Black monochrome Chuck Taylor sneaker.,judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,10,PASS,,"Tan canvas low-top sneaker; only the sole is white, so the shoe is not a white shoe.",judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,11,PASS,,Black knit slip-on sneaker with no white shown.,judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,12,FAIL,negation,"Thumbnail shows a white variant alongside pink, beige and black, so white is not absent.",judge-v2.2-2026-12-04,sonnet
+32,shopee_app_search,13,FAIL,negation,Thumbnail shows white shoes with silver stripes.,judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,1,PASS,,"Stainless steel bottle shown, no plastic body.",judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,2,FAIL,category,"Earthing mat, not a water bottle.",judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,3,FAIL,category,"Earthing bed sheet, not a water bottle.",judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,4,FAIL,category,"Earthing tester kit, not a water bottle.",judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,5,PASS,,Insulated stainless steel water bottle with straw lid.,judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,6,PASS,,Stainless steel insulated straw bottle; picture shows a bottle with a steel body.,judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,7,FAIL,category,"Coffee tumbler/mug, not a water bottle.",judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,8,PASS,,"Stainless steel insulated straw tumbler, drink bottle form, no plastic body.",judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,9,PASS,,500ml stainless steel insulated water bottle; the plastic part is only the lid.,judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,10,PASS,,Vacuum-insulated stainless steel water bottle.,judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,11,PASS,,304 stainless steel vacuum sports bottle.,judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,12,PASS,,"Stainless steel insulated straw tumbler, steel body.",judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,13,PASS,,Stainless steel 304 water bottle/jug.,judge-v2.2-2026-12-04,sonnet
+33,llm_rewrite,14,PASS,,Insulated stainless steel water bottle with push-button lid.,judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,1,FAIL,negation,"Thumbnail shows translucent tinted plastic-bodied bottles marketed as BPA-free, so the body is plastic.",judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,2,FAIL,negation,"Title and image state Tritan material, which is plastic.",judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,3,FAIL,negation,Title says Tritan and the thumbnail shows a clear plastic body.,judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,4,FAIL,negation,Tupperware Eco bottles shown are translucent plastic.,judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,5,FAIL,negation,"Thumbnail shows a translucent BPA-free, lightweight bottle, which is plastic.",judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,6,FAIL,negation,Thumbnail shows a clear plastic bottle with a plastic flip lid.,judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,7,PASS,,"Stainless steel (SUS304) insulated bottle, so the body is not plastic.",judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,8,PASS,,"Insulated vacuum flask whose thumbnail shows a glossy metal-looking body, with no sign of a plastic body.",judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,9,FAIL,negation,Transparent BPA-free flat bottle is clear plastic.,judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,10,PASS,,Stainless steel water bottle shown in the thumbnail.,judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,11,PASS,,"304 stainless steel flask, a metal body.",judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,12,FAIL,negation,"Thumbnail shows a translucent BPA-free lightweight bottle, which is plastic.",judge-v2.2-2026-12-04,sonnet
+33,shopee_app_search,13,UNJUDGEABLE,,"Title gives no material and the thumbnail shows a clear bottle with a grey cap, so plastic versus glass can't be confirmed.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,1,FAIL,category,"Soundcore earbuds, not a smartwatch.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,2,FAIL,category,"Soundcore Liberty 5 earbuds, not a smartwatch.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,3,FAIL,category,"Bluetooth speaker, not a smartwatch.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,4,PASS,,"Xiaomi Redmi Watch 6 Lite smartwatch, non-Apple.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,5,PASS,,"Huawei Watch Fit 4 smartwatch, non-Apple.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,6,PASS,,"Xiaomi Watch S5 smartwatch, non-Apple.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,7,FAIL,category,"Xiaomi Smart Band 11 is a fitness band, not a smartwatch.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,8,PASS,,Generic smart watch with round dial; no Apple branding.,judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,9,PASS,,Generic Bluetooth smart watch; no Apple branding in listing or image.,judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,10,PASS,,"Generic smart watch, no Apple branding.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,11,PASS,,"Generic smart watch, no Apple branding.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,12,PASS,,"CNMJGSQ-brand smart watch, non-Apple.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,13,FAIL,category,"Xiaomi Smart Band 11 & 10 are bands, not smartwatches.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,14,FAIL,negation;brand,"Thumbnail shows an Apple Watch Ultra-style device and the title mimics Apple's Ultra, so it reads as Apple, not an alternative.",judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,15,PASS,,Huawei Band 11 listing calls itself a smartwatch and is non-Apple.,judge-v2.2-2026-12-04,sonnet
+36,llm_rewrite,16,PASS,,"Huawei Watch Fit 5 smartwatch, non-Apple.",judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,1,FAIL,category,"A charging stand/bracket for iWatch is an accessory, not a smartwatch.",judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,2,FAIL,category;negation,"A diamond strap for iWatch is a band accessory, and the thumbnail shows it on an Apple Watch.",judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,3,FAIL,category;negation,"An astronaut charging stand for iWatch is an accessory, and the thumbnail shows an Apple Watch.",judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,4,FAIL,negation,"The thumbnail plainly shows a used Apple Watch (SE/S4/S5/S6 series), which is the excluded brand.",judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,5,PASS,,"A generic non-Apple health smartwatch, shown in the thumbnail as a round black watch.",judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,6,PASS,,The Motorola Moto Watch 40 is a non-Apple smartwatch.,judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,7,PASS,,The Samsung Galaxy Watch6 Classic is a non-Apple smartwatch.,judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,8,PASS,,A generic non-Apple smartwatch with a square screen.,judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,9,PASS,,The Garmin Forerunner 170 is a non-Apple GPS smartwatch.,judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,10,PASS,,"A refurbished Samsung Galaxy Watch, non-Apple.",judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,11,FAIL,negation,"The thumbnail shows an Apple Watch (S4/S5/SE/S6 series) on a stand, which is the excluded brand.",judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,12,PASS,,"LIGE is a non-Apple smartwatch/smart band that the title lists as a smartwatch, though the thumbnail only shows the bands.",judge-v2.2-2026-12-04,sonnet
+36,shopee_app_search,13,PASS,,A generic non-Apple smartwatch showing a 'FUTURE' watch face.,judge-v2.2-2026-12-04,sonnet
+37,llm_rewrite,1,FAIL,category,"This is an a7 III, not an A7 IV.",judge-v2.2-2026-12-04,sonnet
+37,llm_rewrite,2,UNJUDGEABLE,,"It is an A7 IV, but the listing never says body only or lens kit.",judge-v2.2-2026-12-04,sonnet
+37,llm_rewrite,3,FAIL,category,"This is an a7 II, not an A7 IV.",judge-v2.2-2026-12-04,sonnet
+37,llm_rewrite,4,FAIL,category,"This is an A7 III (ILCE-7M3), not an A7 IV.",judge-v2.2-2026-12-04,sonnet
+37,llm_rewrite,5,FAIL,category,"This is a used a7 II, not an A7 IV.",judge-v2.2-2026-12-04,sonnet
+37,llm_rewrite,6,FAIL,category,"This is a Sony A1, not an A7 IV.",judge-v2.2-2026-12-04,sonnet
+37,llm_rewrite,7,FAIL,category,"This is a rear lens cap accessory, not a camera.",judge-v2.2-2026-12-04,sonnet
+37,llm_rewrite,8,FAIL,category,"This is an A7 III, not an A7 IV.",judge-v2.2-2026-12-04,sonnet
+37,llm_rewrite,9,FAIL,category;variant,"This is an a7 V, not an A7 IV, and it is offered as body or lens kit.",judge-v2.2-2026-12-04,sonnet
+37,llm_rewrite,10,FAIL,category,"This is an a6700, not an A7 IV.",judge-v2.2-2026-12-04,sonnet
+37,shopee_app_search,1,FAIL,category,"This is an a7 III, not an a7 IV.",judge-v2.2-2026-12-04,sonnet
+37,shopee_app_search,2,UNJUDGEABLE,,"It is an A7 IV, but the listing never says whether it is body only or comes with a lens.",judge-v2.2-2026-12-04,sonnet
+37,shopee_app_search,3,FAIL,category,"This is an a7 II, not an a7 IV.",judge-v2.2-2026-12-04,sonnet
+37,shopee_app_search,4,FAIL,category,"This is an A7M3 (a7 III), not an a7 IV.",judge-v2.2-2026-12-04,sonnet
+37,shopee_app_search,5,FAIL,category;variant,"This is a used a7 II, and it offers a lens kit option.",judge-v2.2-2026-12-04,sonnet
+37,shopee_app_search,6,FAIL,category,"This is a Sony A1, not an a7 IV.",judge-v2.2-2026-12-04,sonnet
+37,shopee_app_search,7,FAIL,category,"This is a rear lens cap accessory, not a camera.",judge-v2.2-2026-12-04,sonnet
+37,shopee_app_search,8,FAIL,category,"This is an a7 III, not an a7 IV.",judge-v2.2-2026-12-04,sonnet
+37,shopee_app_search,9,FAIL,category,"This is an a7 V, not an a7 IV.",judge-v2.2-2026-12-04,sonnet
+37,shopee_app_search,10,FAIL,category,"This is an a6700, not an a7 IV.",judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,1,PASS,,Listed as Apple 20W USB-C adapter with no compatible/third-party wording.,judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,2,FAIL,category,"It is a 240W cable, not a 20W adapter.",judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,3,FAIL,category,"It is a 60W cable, not a 20W adapter.",judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,4,FAIL,category;feature,"It is a 40W/60W adapter, not 20W.",judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,5,UNJUDGEABLE,,It is a 40W/20W bundle that never names Apple or says it is genuine.,judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,6,FAIL,brand;variant,"Anytrox is a third-party brand, not Apple.",judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,7,FAIL,category;brand;variant,"It is a generic 4-port charger, not an Apple 20W USB-C adapter.",judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,8,PASS,,Listed as Apple 20W PD USB-C charger with no third-party wording.,judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,9,PASS,,Listed as Apple PD 20W USB-C adapter with no third-party wording.,judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,10,FAIL,category;feature,"It is a 40W/60W adapter, not 20W.",judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,11,UNJUDGEABLE,,It is a Lightning bundle with no stated wattage or USB-C adapter confirmation.,judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,12,UNJUDGEABLE,,It is a 20W USB-C set but never names Apple or says it is genuine.,judge-v2.2-2026-12-04,sonnet
+38,llm_rewrite,13,PASS,,Listed as an Apple 20W USB-C charger with no third-party wording.,judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,1,FAIL,category;brand;variant,"Anker wireless charging station, not an Apple 20W USB-C adapter.",judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,2,FAIL,category;brand;variant,"Anker 45W charger, not Apple and not 20W.",judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,3,FAIL,category;brand;variant,"Anker 140W charger, not Apple and not 20W.",judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,4,FAIL,category,"This is a 40W adapter, not 20W.",judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,5,FAIL,category;brand;variant,The listing shows a 40W/20W cable bundle with no Apple brand.,judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,6,PASS,,Titled Apple 20W PD USB-C charger with no compatible/third-party wording.,judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,7,FAIL,category;brand;variant,"Generic Qualcomm QC3.0 charger, not Apple 20W USB-C.",judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,8,UNJUDGEABLE,,"Apple Store bundle with Lightning cable, but the wattage isn't stated.",judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,9,PASS,,Apple PD 20W USB-C adapter with no third-party wording.,judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,10,UNJUDGEABLE,,"It is a 20W USB-C adapter marked 'Original', but Apple isn't named.",judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,11,FAIL,category,"This is a 40W adapter, not 20W.",judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,12,FAIL,variant;brand,"Generic 20W charger and cable set 'for iPhone', with no Apple brand.",judge-v2.2-2026-12-04,sonnet
+38,shopee_app_search,13,PASS,,"Apple 20W USB-C charger, with a cable included in the bundle.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,1,FAIL,category;variant,"A gaming monitor, not a PS5 Slim console.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,2,FAIL,category;variant,"A monitor, not a console.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,3,FAIL,category;variant,"A monitor, not a console.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,4,FAIL,category;variant,"A kitchen hob and hood set, not a console.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,5,FAIL,category;variant,"A phone case, not a console.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,6,FAIL,category;variant,"A controller, not a console.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,7,FAIL,category;variant,"A controller charging station, which is an accessory.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,8,FAIL,category;variant,"A digital game, not a console.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,9,FAIL,category;variant,"A charging station for PlayStation Portal, which is an accessory.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,10,FAIL,category;variant,"A dust cover, which is an accessory.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,11,FAIL,category;variant,"A skin sticker, which is an accessory.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,12,FAIL,category;variant,"A women's camisole, not a console.",judge-v2.2-2026-12-04,sonnet
+40,llm_rewrite,13,FAIL,category;variant,"A Nintendo Switch 2, not a PS5 Slim.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,1,FAIL,category;variant,"A gaming monitor, not a PS5 Slim console.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,2,FAIL,category;variant,"A monitor, not a console.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,3,FAIL,category;variant,"A monitor, not a console.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,4,FAIL,category;variant,"A kitchen hob and hood, not a console.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,5,FAIL,category;variant,"A phone case, not a console.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,6,FAIL,category;variant,"A controller, which is an accessory and not a console.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,7,FAIL,category;variant,"A controller charging station, which is an accessory.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,8,FAIL,category;variant,"A digital game, not a console.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,9,FAIL,category;variant,"A charging station for PlayStation Portal, which is an accessory.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,10,FAIL,category;variant,"A dust cover, which is an accessory.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,11,FAIL,category;variant,"A skin sticker, which is an accessory.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,12,FAIL,category;variant,"A women's camisole, not a console.",judge-v2.2-2026-12-04,sonnet
+40,shopee_app_search,13,FAIL,category;variant,"A Nintendo Switch 2, not a PS5 Slim.",judge-v2.2-2026-12-04,sonnet

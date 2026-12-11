@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does Shopee search understand what you type</title>
+<meta name="claude:search" content="An independent case study that tests Shopee Singapore's search box on 20 shopper queries and grades every result against what the shopper asked for. It reads like a newspaper data report: headline numbers, a per-query bar chart, a prediction scorecard, the worst failures and a method section. Also a search relevance audit or LLM-as-judge evaluation write-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a data desk's report, plain and exact, written by one analyst in the first person.
+   IDEA: a graded test sheet: every query gets a mark, every mark is shown.
+   PICTURE: one row per query, a bar for Shopee's own search and a tick for the rewritten query.
+   COLOUR and TYPE: white, black, one cobalt mass; Sofia Sans Condensed 800 with Instrument Sans.
+   LAYOUT: finding and three figures, then the chart, then calm sections with their point as heading. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#5c5c5c,#b5aaa4);--line:light-dark(#e3e3e3,#2e2421);--v:#2747d6;--soft:light-dark(#e6ebff,#1a2050)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,.big{font-family:"Sofia Sans Condensed",sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px);max-width:22ch}
+h2{font-size:clamp(26px,3vw,34px);margin-bottom:14px;max-width:30ch}
+p{max-width:68ch;margin:0 0 14px}
+.dek{color:var(--mute);font-size:17px;margin-top:16px}
+.hero{background:var(--v);color:#fff}
+.hero .dek{color:#dfe5ff}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.fig1{border-top:2px solid #fff;padding-top:10px}
+.big{font-size:clamp(38px,5vw,52px)}
+.fig1 span{display:block;font-size:15px;line-height:1.4}
+.chart{display:grid;gap:4px;margin-top:8px}
+.grp{font-weight:600;margin:18px 0 6px;font-size:15px}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 7.5em;gap:12px;align-items:center;font-size:14px}
+.q{font-family:ui-monospace,Menlo,monospace;font-size:13px;overflow-wrap:anywhere}
+.track{position:relative;height:18px;background:var(--line)}
+.bar{position:absolute;inset:0 auto 0 0;background:var(--ink)}
+.tick{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--v)}
+.val{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.key{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;color:var(--mute);margin-top:14px}
+.key i{display:inline-block;width:14px;height:12px;background:var(--ink);margin-right:6px;vertical-align:-1px}
+.key i.t{width:3px;background:var(--v)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.v-ok{font-weight:600}.v-no{color:var(--v);font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card h3{font-size:17px;margin:0 0 4px}.card .q{display:block;margin-bottom:8px}
+.card ol{margin:0;padding-left:20px;font-size:14px}.card li{margin-bottom:4px}
+.note{background:var(--soft);padding:16px 18px;max-width:72ch;margin:10px 0 18px}
+.small{font-size:13.5px;color:var(--mute)}
+.sum{max-width:72ch;padding-left:22px;margin:0 0 14px}.sum li{margin-bottom:12px}
+.scroll{overflow-x:auto}
+@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.figs{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr) 5.5em}.row .track{grid-column:1/-1;grid-row:2}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.bar{transform-origin:left;animation:grow .7s ease-out both}@keyframes grow{from{transform:scaleX(0)}}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+
+<header class="band hero"><div class="wrap">
+<h1>Shopee's search got all 5 queries a filter can express right, and about half of the harder ones</h1>
+<p class="dek">I typed 20 real shopper queries into Shopee Singapore's search box and graded every result against what the shopper asked for. Then I tested a cheap fix: let an AI turn each query into a price filter and seller-style words before searching. Independent case study, not affiliated with Shopee. Data collected 4 December 2026.</p>
+<div class="figs">
+<div class="fig1"><div class="big">100% vs 54%</div><span>Share of the first 10 non-ad results that fit the query, on queries a filter can fully express (price, brand, category) versus queries with something a filter cannot say (a feature, a model variant, a not).</span></div>
+<div class="fig1"><div class="big">22%</div><span>Share of sponsored results that fit the query, against 67% for the non-ad results on the same pages.</span></div>
+<div class="fig1"><div class="big">15 → 0</div><span>Results that broke a price the shopper typed, before and after the price was moved into Shopee's own price filter.</span></div>
+</div>
+</div></header>
+
+<section class="band"><div class="wrap">
+<h2>In short: the search works when a filter can say what the shopper wants, and the cheapest fix is to turn their words into filters</h2>
+<ol class="sum">
+<li><b>A typed price does not reliably filter.</b> A shopper typing <span class="q">wireless earbuds under $50 with active noise cancelling</span> still got a 154.90 dollar headset. Moving the price into the price filter cut over-budget results from 15 to 0, and that query went from 40% to 100% fitting.</li>
+<li><b>Queries with a not can be rescued by rewording.</b> Turning <span class="q">phone case, not clear</span> into matte black lifted it from 10% to 40%; sneakers not white went from 50% to 70%, water bottle not plastic from 67% to 90%. The cost: the rewrite guesses a narrower request than the shopper made.</li>
+<li><b>Exact model names fail.</b> For <span class="q">sony a7 iv body only</span>, no gradable result was an A7 IV body. The three exact-model queries scored 12%, and rewording did not help.</li>
+<li><b>Ads match the query far less often than other results:</b> 22% against 67%, worse on 16 of the 18 queries that showed ads. That may be deliberate cross-selling, so I raise it as a question, not a verdict.</li>
+</ol>
+<p class="small">The limits, stated up front: 20 queries, one account, one day; an AI grader that agreed with my blind marks 70% of the time. Details below.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Query by query: where the search box holds and where it breaks</h2>
+<p>Each bar is the share of the first 10 non-ad results that met every condition in the query, on Shopee's own search box. The blue tick is the same measure after the AI rewrote the query. Results the listing gave no way to judge are left out of the share; the small number after each value is how many results were graded. Rows with fewer than 5 graded results are too small to read much into.</p>
+<div class="key"><span><i></i>Shopee search box, as typed</span><span><i class="t"></i>After the AI rewrite</span></div>
+<div class="chart" id="chart"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>What the AI rewrite actually did: a price filter on 5 queries, new words on 7, nothing on 8</h2>
+<p>The rewrite was written once by Claude Sonnet and frozen before any rewritten search ran. It did two different things, and they behaved differently.</p>
+<p><b>Price filter, 5 queries.</b> It took the price out of the sentence and set Shopee's price filter instead: <span class="q">yoga mat under $30 6mm thick</span> became yoga mat 6mm with a 30 dollar limit. Price breaks fell to 0. Overall fit on these queries rose less, from 65% to 74% (28 to 32 of 43 graded results), because the feature part still failed: no rice cooker under 60 dollars said it had a stainless steel inner pot.</p>
+<p><b>New words, 7 queries.</b> It swapped a request no filter can express for words a seller writes: not clear became matte black, non mechanical became membrane, not apple became a list of other brands. Three queries improved, two stayed flat and two got worse; pooled, fit went from 63% to 67%.</p>
+<p><b>Unchanged, 8 queries.</b> For 4 of the 5 filter-only queries, both feature queries and 2 of the 3 exact-model queries it changed nothing, so those pages are the same in both bars.</p>
+<div class="note">Two things to read carefully. First, on the price queries the rewrite changed the words and the price filter together, so this test cannot say which change did the work; a third search with only the filter set would. Second, the price limit was set through the page address (maxPrice=50 in the link), and Shopee did not show it in its price box. Every saved result on those pages was within the limit, which suggests the filter applied, but I have not separately confirmed it.</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>I wrote five predictions before I graded anything. Two held, one was plainly wrong, two came out mixed</h2>
+<p>Each prediction was signed on 4 December 2026, before any result was scored, together with the result that would prove it wrong. Here is how each one came out.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Prediction</th><th>What I said would happen</th><th>What happened</th><th>Verdict</th></tr></thead>
+<tbody id="hyp"></tbody>
+</table></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>The three worst pages: the search reads the product family and drops the detail</h2>
+<div class="cards" id="fails"></div>
+<p class="small" style="margin-top:16px">Titles shortened. Positions count from the top of the results page, ads included.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Can you trust the grader? Blind, it agreed with me 70% of the time; the gaps were mostly my mistakes</h2>
+<p>An AI grader (Claude Sonnet) marked all 514 results as pass, fail or cannot tell, using only what the results page shows. To check it, I graded 66 results myself first, blind, without seeing its marks. We agreed on 46 of 66, which is 69.7% (Cohen's kappa 0.50, a measure of agreement beyond chance). My own bar to publish was 90%, so on the blind number alone the grader is not good enough.</p>
+<p>I then reread all 20 disagreements against the written grading rules. In 15, I had made the slip: I passed a Sony a7 III, an a7 II, an A1, an a6700 and an 8 dollar rear lens cap for the query <span class="q">sony a7 iv body only</span>, and a saucepan and a frying pan for a rice cooker query. Four were honestly unclear, such as whether a Xiaomi Smart Band counts as a smartwatch, or whether a rice cooker sold as stainless steel has a stainless steel inner pot. In one the grader was wrong: it failed an Apple Watch look-alike for the query <span class="q">smart watch not apple</span>, though it is not an Apple product.</p>
+<div class="note">If my 15 slips are corrected, agreement is 61 of 66, which is 92.4%. I did this review after seeing the grader's marks, so treat 92.4% as the upper end and 69.7% as the lower end. On a first batch of 102 results that I used to tune the grader's instructions, it agreed with me 78.4% of the time, and I have not reread those disagreements yet.</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>What I would ship first: read the price out of the query, reword the nots, treat model names as exact</h2>
+<p><b>Read the typed price into the price filter.</b> On Shopee's box, 15 results across four price queries broke a price the shopper typed, such as <span class="q">wireless earbuds under $50 with active noise cancelling</span>, which showed noise reducing earplugs and a 154.90 dollar Baseus headset. When the rewrite moved the price into the real price filter, price breaks fell to 0 and that query went from 40% to 100% (10 and 7 graded results). The rewrite used an AI model; a plain rule that reads a typed price might do the same job more cheaply, but I did not test that.</p>
+<p><b>Treat model numbers and variants as exact.</b> The three queries that name a precise model scored 12% on the box, and the rewrite barely moved them (11%). A shopper who types a7 iv wants an a7 IV, not the family it belongs to.</p>
+<p><b>Turn a not into words sellers write.</b> No filter can say not clear, but matte black can be searched. On three of the five not queries this lifted fit by 20 to 30 points. It should be offered as a suggestion the shopper can undo, because it narrows what they asked for.</p>
+<p><b>Ask whether ads need a relevance floor.</b> Only 22% of sponsored results fit the query, and of the first three results a shopper sees, ads included, 19% fit. Some of this may be deliberate: three gaming monitor ads on a PS5 search are a plausible cross-sell. The question for the ads team is whether those ads earn their place or just push the right product down.</p>
+<p><b>What I tested and would not lead with.</b> An AI rewrite of every query added 6 points on the hard queries, under the 10 point bar I set in advance, and it made four queries worse: the genuine Apple charger (50% to 33%), the rice cooker (14% to 0%), <span class="q">air fryer under $80</span> (100% to 89%) and <span class="q">logitech keyboard with quiet keys</span> (100% to 0%, but on only 2 graded results). My prediction said that if the rewrite failed, the problem is that sellers do not state the attribute, so the fix moves to seller-side attribute tagging. That is consistent with the data but not proven by it: only 12% of results were impossible to judge from the listing.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>How this was done, and what it cannot tell you</h2>
+<p>Twenty queries in five types: 5 that filters can fully express, 5 that mix a price with a feature, 5 with a not, 3 that name an exact model variant, and 2 with an attribute no filter covers. Each query was typed into shopee.sg on 4 December 2026, logged in to one Singapore account, and every result on the first page was saved with a small browser script, ads marked as ads. The AI rewrite of each query was written and frozen before any rewritten search ran; for 8 queries the rewrite kept the original words, so those pages are shared.</p>
+<p><b>Who did what.</b> I collected every page by hand in my own browser. An AI grader marked all 514 saved results against a fixed list of what each query requires. My own blind marks on 168 of them (two batches) exist only to check that grader; none of the headline numbers come from them.</p>
+<p><b>How sure are the big numbers?</b> I redrew the 20 queries at random 10,000 times and recomputed each gap, treating a query, not a result, as one observation. The gap between filter-only and harder queries stays between 28 and 63 points; the gap between ads and other results stays between 30 and 64 points. The rewrite's average gain on the 15 harder queries is 3 points, anywhere from minus 16 to plus 18, so even the top of that range misses the plus 20 I predicted.</p>
+<p>The limits are real. Twenty queries from one account on one day is a spot check of a pattern, not a measure of Shopee's search overall, and results are personalised. The grader agreed with me only 69.7% of the time before review; the next step is a second person marking the 20 disputed results blind, so the corrected figure does not rest on my judgement alone. For <span class="q">ps5 slim disc edition</span>, I checked a week later, on 11 December, from the same account. The console is listed: searching <span class="q">ps5 slim</span> shows almost only PS5 consoles, including a PS5 Slim disc version. The full query still gave a page led by unrelated products whose titles contain the word slim, such as a slim keyboard, slim-fit clothes and a slim Christmas tree, and the first listing titled as the disc version appeared around the 29th result. So that zero measures the search, not the catalogue: adding disc edition to a query that works on its own made the page worse.</p>
+<p class="small">Data, grading rules, grader instructions and every verdict: repository link to be added. Built by Sai Eshwar, MSc Management of Technology, National University of Singapore.</p>
+</div></section>
+
+<script>
+{
+const rows=[
+["g","Filters can fully express it"],
+["nintendo switch",100,10,100,10],["xiaomi power bank",100,10,100,10],["logitech mouse",100,10,100,10],["air fryer under $80",100,10,89,9],["office chair",100,10,100,10],
+["g","Something a filter cannot say"],
+["wireless earbuds under $50 with active noise cancelling",40,10,100,7],["air fryer under $100 with glass window",67,6,100,7],["yoga mat under $30 6mm thick",90,10,100,10],["logitech keyboard with quiet keys",100,5,0,2],["rice cooker under $60 with stainless steel inner pot",14,7,0,10],
+["burr coffee grinder",100,10,100,10],["waterproof bluetooth speaker ip67",50,4,50,4],
+["phone case, not clear",10,10,40,10],["non mechanical keyboard",100,10,100,10],["sneakers not white",50,10,70,10],["water bottle not plastic",67,6,90,10],["smart watch not apple",80,10,80,10],
+["sony a7 iv body only",0,9,0,9],["genuine apple 20w charger",50,6,33,9],["ps5 slim disc edition",0,10,0,10]];
+document.getElementById('chart').innerHTML=rows.map(r=>r[0]==='g'?`<div class="grp">${r[1]}</div>`:
+`<div class="row"><div class="q">${r[0]}</div><div class="track"><div class="bar" style="width:${r[1]}%"></div><div class="tick" style="left:calc(${r[3]}% - 1.5px)"></div></div><div class="val">${r[1]}% <span class="small">n=${r[2]}</span> → ${r[3]}%</div></div>`).join('');
+
+const hyp=[
+["1. The box handles what filters can say and fails what they cannot","At least 85% on filter-only queries, at most 50% on the rest. Wrong if the gap is under 20 points.","100% (50 results) against 54% (123 results), a 46 point gap. The 54% missed my 50% line by 4 points.","Mostly held"],
+["2. A typed price is ignored","Results break the typed price at least as often as the feature. Wrong if price breaks are under half of feature breaks.","Depends on how you count. Among the first 10 non-ad results on the price plus feature queries, 12 broke the typed price and 4 broke the feature. Across the whole page, ads included, 13 broke the price and 16 the feature: short of my prediction, though not under the half that would kill it.","Mixed"],
+["3. A not in the query fails","The excluded thing shows up in more than half of the first 10. Wrong if under a quarter.","It showed up in 18 of the first 50 non-ad results (36%), or 25 of 50 (50%) counting ads. Neither is above half, and neither is under a quarter. Worst: phone case, not clear, where 9 of the first 10 non-ad results were clear.","Neither: between the lines"],
+["4. An AI rewrite fixes most of the gap","At least +20 points on the hard queries. Wrong if under +10.","+6 points (54% to 60%). On the 11 hard queries where the rewrite changed the words, +8 (60% to 68%).","Wrong"],
+["5. Ads are less relevant than non-ad results","Ads at least 15 points lower. Wrong if under 5.","22% for ads (58 results) against 67% for non-ad results: 45 points lower.","Held"]];
+document.getElementById('hyp').innerHTML=hyp.map(h=>`<tr><td><b>${h[0]}</b></td><td>${h[1]}</td><td>${h[2]}</td><td class="${h[3]==='Wrong'?'v-no':'v-ok'}">${h[3]}</td></tr>`).join('');
+
+const fails=[
+["The model number is read as a family","sony a7 iv body only","0 of 9 gradable non-ad results fit. One listing was an A7 IV, but did not say body only.",["Sony a7 III, brand new, 1,699 dollars","Sony a7 II body only, 1,650 dollars","Sony A1 body only, 7,699 dollars","Sony body cap and rear lens cap set, an accessory, 8 dollars","Sony a6700 body only, 1,800 dollars"]],
+["The product never appears","ps5 slim disc edition","0 of 10. Top of the page: three gaming monitor ads, then a gas hob.",["PRISM+ 22 inch gaming monitor (ad)","PRISM+ 34 inch ultrawide monitor (ad)","PRISM+ 24 inch curved monitor (ad)","Fujioh domino gas hob, 1,354 dollars","Samsung Galaxy Z Flip 5 clear case"]],
+["The not is dropped","phone case, not clear","1 of the first 10 non-ad results fit. The shopper asked for anything but clear, and got clear.",["Gentlemade Luminous Clear Case (ad)","Gentlemade Atmos case, frosted in the photo (ad)","Gentlemade Noir Clear Case (ad)","LionShield Samsung case, clear in the photo","LionShield iPhone airbag case, transparent in the photo"]]];
+document.getElementById('fails').innerHTML=fails.map(f=>`<div class="card"><h3>${f[0]}</h3><span class="q">${f[1]}</span><p style="font-size:14.5px">${f[2]}</p><ol>${f[3].map(x=>`<li>${x}</li>`).join('')}</ol></div>`).join('');
+}
+</script>
+</body>
+</html>

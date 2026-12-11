@@ -1,0 +1,4 @@
+thumbs/
+__pycache__/
+chatgpt/
+.DS_Store
